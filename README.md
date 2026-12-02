@@ -22,6 +22,10 @@ The goal of this series is to practise the core security operations workflow: ge
 
 A related AWS honeypot/SIEM project is documented in the [Afukam Project Journal](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head). The controlled SSH brute-force investigation and Wazuh correlation validation are recorded in the [investigation report](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head/blob/main/investigations/2026-12-02-ssh-brute-force.md). The journal contains the environment build, troubleshooting history, detection notes, and evidence plan. This SIEM Lab Series repository links to the investigation rather than duplicating the full AWS lab build.
 
+## AWS Cowrie + Wazuh investigation
+
+A related AWS honeypot/SIEM project is documented in the [Afukam Project Journal](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head). The controlled SSH brute-force investigation and Wazuh correlation validation are recorded in the [investigation report](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head/blob/main/investigations/2026-12-02-ssh-brute-force.md). The journal contains the environment build, troubleshooting history, detection notes, and evidence plan. This SIEM Lab Series repository links to the investigation rather than duplicating the full AWS lab build.
+
 ## Detection engineering documentation
 
 Use the [Detection Validation Record](./DETECTION-VALIDATION-TEMPLATE.md) to document each detection exercise consistently. Record the exact query or rule, telemetry prerequisites, controlled test, observed result, false-positive considerations, and limitations.
