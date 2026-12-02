@@ -18,13 +18,15 @@ The goal of this series is to practise the core security operations workflow: ge
 - Focus: Splunk Enterprise, Universal Forwarder setup, log ingestion, searches, reports, and dashboards.
 - Evidence: see the [SIEM 2 evidence checklist](./SIEM%202/EVIDENCE-README.md) and [evidence-reviewed lab report](./SIEM%202/LAB-REPORT.md).
 
-## AWS Cowrie + Wazuh investigation
+## Related project — AWS Cowrie + Wazuh
 
-A related AWS honeypot/SIEM project is documented in the [Afukam Project Journal](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head). The controlled SSH brute-force investigation and Wazuh correlation validation are recorded in the [investigation report](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head/blob/main/investigations/2026-12-02-ssh-brute-force.md). The journal contains the environment build, troubleshooting history, detection notes, and evidence plan. This SIEM Lab Series repository links to the investigation rather than duplicating the full AWS lab build.
+A separate AWS honeypot/SIEM project is documented in the [Afukam Project Journal](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head). The project integrates Cowrie SSH honeypot telemetry with Wazuh and includes custom detection rules, controlled authentication-failure testing, alert correlation, and investigation notes.
 
-## AWS Cowrie + Wazuh investigation
+- [Project phases and implementation notes](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head/blob/main/AWS-Cowrie-Wazuh-SIEM-Lab.md)
+- [December 2 SSH brute-force investigation](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head/blob/main/investigations/2026-12-02-ssh-brute-force.md)
+- [Redacted Wazuh alert-review evidence (PDF)](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head/blob/main/2026-12-02-wazuh-alert-review-REDACTED.pdf)
 
-A related AWS honeypot/SIEM project is documented in the [Afukam Project Journal](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head). The controlled SSH brute-force investigation and Wazuh correlation validation are recorded in the [investigation report](https://github.com/Afukam/What-s-going-on-in-Afukam-s-head/blob/main/investigations/2026-12-02-ssh-brute-force.md). The journal contains the environment build, troubleshooting history, detection notes, and evidence plan. This SIEM Lab Series repository links to the investigation rather than duplicating the full AWS lab build.
+This repository links to the AWS investigation rather than duplicating its infrastructure build and evidence.
 
 ## Detection engineering documentation
 
